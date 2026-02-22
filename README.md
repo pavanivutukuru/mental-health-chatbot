@@ -40,5 +40,3 @@ http://3.109.183.253:8501
 
 This chatbot provides emotional support and is not a substitute for professional medical advice.
 
-👩‍💻 Author
-Pavani Vutukuru
